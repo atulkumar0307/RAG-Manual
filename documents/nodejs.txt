@@ -1,0 +1,3 @@
+Node.js is a JavaScript runtime built on Chrome's V8 JavaScript engine.
+It uses an event-driven, non-blocking I/O model.
+Node.js is commonly used to build backend APIs and real-time applications.

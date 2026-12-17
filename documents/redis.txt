@@ -1,0 +1,3 @@
+Redis is an in-memory data store.
+It is commonly used for caching, session management, rate limiting, and real-time application state.
+Redis supports data structures such as strings, hashes, lists, and sets.
